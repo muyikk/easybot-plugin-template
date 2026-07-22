@@ -1,13 +1,15 @@
 # EasyBot 插件开发模板
 
-此模板帮助你快速开始开发 EasyBot 本地插件。
+此模板帮助你快速开始开发 [EasyBot](https://github.com/muyikk/EasyBot) 本地插件。EasyBot 是一款AI聊天IM机器人框架，通过插件系统扩展机器人的行为和能力，本模板提供了插件开发的标准结构和工具链。
+
+项目已配置好大模型可读的开发指南（`CLAUDE.md` + `docs/plugin-development-guide.md`），可直接使用 Claude Code 等 AI 工具定制你想要的插件。
 
 ## 快速开始
 
 ### 1. 复制模板
 
 ```bash
-cp -r easybot-plugin-template my-first-plugin
+git clone git@github.com:muyikk/easybot-plugin-template.git my-first-plugin
 cd my-first-plugin
 npm install
 ```
@@ -33,6 +35,8 @@ npm run watch        # 监听文件变更自动编译
 2. 点击 **「实时调试」** 按钮
 3. 选择你的插件文件夹（本目录）
 4. 插件会被加载并标记为「实时」状态
+5. 本目录执行 `npm run watch`
+
 
 之后每次修改 `plugin.js` 并保存，EasyBot 会自动检测并热加载插件，无需重启！
 
@@ -56,8 +60,7 @@ my-first-plugin/
 
 ## 更多文档
 
-- 查看 `docs/plugin-development-guide.md` 获取完整的插件 API 参考和类型定义
-- 在 EasyBot → 插件设置 → 添加插件 → **「获取插件开发指南」** 可导出最新版本
+- 查看 [插件开发指南](https://github.com/muyikk/easybot-plugin-template/blob/main/docs/plugin-development-guide.md) 获取完整的插件 API 参考和类型定义
 
 ## 许可
 
