@@ -1,0 +1,17 @@
+{
+  "name": "easybot-plugin-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EasyBot 本地插件开发模板",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch plugin.js",
+    "build": "esbuild src/plugin.ts --bundle --format=esm --outfile=plugin.js --platform=node --external:node:*",
+    "watch": "esbuild src/plugin.ts --bundle --format=esm --outfile=plugin.js --platform=node --external:node:* --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  }
+}
